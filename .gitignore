@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Local firmware/template trees and extracted audio (proprietary; never commit)
+src/rootfsa7/
+src/rootfs15/
+src/user_a1_sounds/
+
+# Build outputs (compiled DSO and metadata)
+src/liba6500sound*.so
+src/liba6500sound*.meta.json
